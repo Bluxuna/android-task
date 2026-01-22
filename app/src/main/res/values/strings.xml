@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">PhotoEditor</string>
+    <string name="compare">Compare</string>
+    <string name="tool_pick">Pick</string>
+    <string name="tool_crop">Crop</string>
+    <string name="tool_adjust">Adjust</string>
+    <string name="tool_draw">Draw</string>
+    <string name="tool_text">Text</string>
+    <string name="tool_sticker">Emoji</string>
+    <string name="tool_save">Save</string>
+    <string name="label_brightness">Brightness</string>
+    <string name="label_contrast">Contrast</string>
+    <string name="label_exposure">Exposure</string>
+    <string name="label_saturation">Saturation</string>
+    <string name="label_blur">Blur</string>
+    <string name="label_brush_color">Brush Color</string>
+    <string name="tool_camera">Camera</string>
+    <string name="tool_upload">Upload</string>
+
+</resources>
